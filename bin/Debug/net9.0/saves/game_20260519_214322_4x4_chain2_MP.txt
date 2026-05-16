@@ -1,0 +1,12 @@
+Date: 2026-05-19 21:43:22
+Size: 4x4
+Chain: 2
+Mode: Multiplayer
+Result: Player X wins!
+
+      1  2  3  4
+    ------------
+  1|  X  O  .  .
+  2|  X  .  .  .
+  3|  .  .  .  .
+  4|  .  .  .  .

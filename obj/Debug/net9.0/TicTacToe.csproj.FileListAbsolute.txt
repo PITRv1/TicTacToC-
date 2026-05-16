@@ -1,0 +1,14 @@
+C:\Users\peter\Desktop\files\obj\Debug\net9.0\TicTacToe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\peter\Desktop\files\obj\Debug\net9.0\TicTacToe.AssemblyInfoInputs.cache
+C:\Users\peter\Desktop\files\obj\Debug\net9.0\TicTacToe.AssemblyInfo.cs
+C:\Users\peter\Desktop\files\obj\Debug\net9.0\TicTacToe.csproj.CoreCompileInputs.cache
+C:\Users\peter\Desktop\files\bin\Debug\net9.0\TicTacToe.exe
+C:\Users\peter\Desktop\files\bin\Debug\net9.0\TicTacToe.deps.json
+C:\Users\peter\Desktop\files\bin\Debug\net9.0\TicTacToe.runtimeconfig.json
+C:\Users\peter\Desktop\files\bin\Debug\net9.0\TicTacToe.dll
+C:\Users\peter\Desktop\files\bin\Debug\net9.0\TicTacToe.pdb
+C:\Users\peter\Desktop\files\obj\Debug\net9.0\TicTacToe.dll
+C:\Users\peter\Desktop\files\obj\Debug\net9.0\refint\TicTacToe.dll
+C:\Users\peter\Desktop\files\obj\Debug\net9.0\TicTacToe.pdb
+C:\Users\peter\Desktop\files\obj\Debug\net9.0\TicTacToe.genruntimeconfig.cache
+C:\Users\peter\Desktop\files\obj\Debug\net9.0\ref\TicTacToe.dll

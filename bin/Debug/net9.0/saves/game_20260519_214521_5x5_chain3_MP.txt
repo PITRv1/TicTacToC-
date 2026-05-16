@@ -1,0 +1,13 @@
+Date: 2026-05-19 21:45:21
+Size: 5x5
+Chain: 3
+Mode: Multiplayer
+Result: Player X wins!
+
+      1  2  3  4  5
+    ---------------
+  1|  X  O  O  .  .
+  2|  .  X  .  .  .
+  3|  .  .  X  .  .
+  4|  .  .  .  .  .
+  5|  .  .  .  .  .

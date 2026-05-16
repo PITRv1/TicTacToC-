@@ -1,0 +1,12 @@
+Date: 2026-05-17 12:46:57
+Size: 4x4
+Chain: 3
+Mode: Singleplayer
+Result: Player X wins!
+
+      1  2  3  4
+    ------------
+  1|  X  O  .  O
+  2|  .  X  X  O
+  3|  .  X  O  .
+  4|  .  X  .  .
